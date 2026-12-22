@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <title>Приглашение для Жанель</title>
 <meta name="claude:search" content="Интерактивное приглашение на ужин с реалистичным 3D-котёнком снежного барса, на русском. Котёнок выходит из снегопада, садится, машет лапой и здоровается, его можно погладить. Потом он уходит на задний план, а на экране появляются день, ползунок времени с луной и кнопка ответа в Telegram.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#4f5061">
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@400;600;700&display=swap">
 <style>
-:root{color-scheme:dark;--w:#f1f0f6;--n:#17182a}
+:root{--tp:#4f5061;--bz:#b7bbc8;color-scheme:dark;--w:#f1f0f6;--n:#17182a}
 *{box-sizing:border-box}
 html,body{height:100%}
 body{margin:0;overflow:hidden;background:#4b4d5f;color:var(--w);font:18px/1.35 "Shantell Sans","Segoe Print",system-ui,sans-serif}
@@ -57,7 +57,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 #snd{position:fixed;left:max(12px,env(safe-area-inset-left));top:12px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(29,30,52,.45)}
 #snd:hover{background:rgba(29,30,52,.7)}#snd svg{width:24px;height:24px}
 #hand{position:fixed;left:0;top:0;width:58px;height:58px;margin:-14px 0 0 -26px;pointer-events:none;transition:opacity .35s;filter:drop-shadow(0 4px 6px rgba(15,15,30,.45))}
-#ld{position:fixed;inset:0;display:grid;place-items:center;background:#565868;font-size:22px;transition:opacity 1.5s ease}
+#ld{position:fixed;inset:0;display:grid;place-items:center;background:linear-gradient(var(--tp) 52%,var(--bz));font-size:22px;transition:opacity 1.5s ease}
 [hidden]{display:none!important}
 @media(min-width:820px),(min-aspect-ratio:5/4){
 #hi{right:auto;width:46%;height:auto;bottom:auto;top:50%;margin-top:-1.1em;padding:0 0 0 max(5vw,32px);text-align:left;color:var(--w);font-size:clamp(48px,6vw,92px);text-shadow:0 2px 18px rgba(20,20,36,.45)}
@@ -67,11 +67,11 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 #arc{width:min(100%,420px);height:108px;margin:8px 0 20px}#adr{font-size:23px;margin-top:14px!important}#las{font-size:20px}#go{margin-top:28px;width:min(100%,420px);min-height:60px;font-size:21px}#ui #nt{font-size:17px}}
 @media(min-aspect-ratio:5/4) and (max-height:520px){#ui{padding-left:max(4vw,70px)}#q{font-size:16px}#day{font-size:21px;margin-top:0!important}#clk{font-size:46px;margin-top:0}#arc{height:62px;width:300px;margin:0 0 12px}#adr{font-size:15px;margin-top:0!important}#las{font-size:14px}#go{min-height:44px;margin-top:8px;font-size:17px;width:300px}#ui #nt{font-size:13px;min-height:22px;padding-top:4px}#hi{font-size:40px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.up{padding-bottom:.24em!important;margin-bottom:-.16em!important}#ui #las{margin-bottom:12px!important}@media(max-height:780px) and (max-aspect-ratio:5/4){#clk{font-size:60px!important}#arc{height:76px!important;margin:0 0 12px!important}#day{font-size:24px!important}#adr{font-size:17px!important}#las{font-size:16px!important}#go{min-height:50px!important}}@media(max-height:610px) and (max-aspect-ratio:5/4){#clk{font-size:44px!important}#arc{height:58px!important}#day{font-size:20px!important}#adr{font-size:15px!important}#las{font-size:14px!important;margin-bottom:6px!important}#go{min-height:44px!important}}</style>
+.up{padding-bottom:.24em!important;margin-bottom:-.16em!important}#ui #las{margin-bottom:12px!important}@media(max-height:780px) and (max-aspect-ratio:5/4){#clk{font-size:60px!important}#arc{height:76px!important;margin:0 0 12px!important}#day{font-size:24px!important}#adr{font-size:17px!important}#las{font-size:16px!important}#go{min-height:50px!important}}@media(max-height:610px) and (max-aspect-ratio:5/4){#clk{font-size:44px!important}#arc{height:58px!important}#day{font-size:20px!important}#adr{font-size:15px!important}#las{font-size:14px!important;margin-bottom:6px!important}#go{min-height:44px!important}}#bt,#bz{position:fixed;left:0;right:0;height:12px;z-index:50;pointer-events:none;display:none;background-color:var(--tp)}#bt{top:0}#bz{bottom:0;background-color:var(--bz)}#gt,#gz{position:fixed;left:0;right:0;pointer-events:none;display:none}#gt{top:12px;height:28px;background:linear-gradient(var(--tp),transparent)}#gz{bottom:12px;height:40px;background:linear-gradient(transparent,var(--bz))}@media(pointer:coarse){#bt,#bz,#gt,#gz{display:block}body{background:var(--tp)}#snd{top:max(12px,env(safe-area-inset-top))}}</style>
 </head>
 <body>
 <canvas id="c" role="img" aria-label="Пушистый котёнок снежного барса сидит в снегу и мурлычет"></canvas>
-<button id="pet" class="off"><svg viewBox="0 0 58 44" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M54 6C44 26 28 34 8 32M20 20 7 32l15 9"/></svg><span id="petT">погладь</span></button>
+<i id="gt"></i><i id="gz"></i><i id="bt"></i><i id="bz"></i><button id="pet" class="off"><svg viewBox="0 0 58 44" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M54 6C44 26 28 34 8 32M20 20 7 32l15 9"/></svg><span id="petT">погладь</span></button>
 <h1 id="hi" class="off"></h1>
 <section id="ui" hidden aria-label="Ответ на приглашение">
 <p id="q" class="up"><span style="--i:0"></span></p>
@@ -185,8 +185,8 @@ function hair(a,b,c,r){const cu=new T.QuadraticBezierCurve3(a,b,c),g=new T.TubeG
 D.wk.forEach(([x,y,z,s],i)=>{const k=i%6,L=.26+.06*(k%3),up=[.05,.0,.08,-.05,-.02,-.08][k],a=new T.Vector3(x,y,z-.006);hair(a,new T.Vector3(x+s*L*.55,y+up*.8,z+.02),new T.Vector3(x+s*L*1.2,y+up-.07,z-.10),.0017)});
 
 /* --- фон, снег --- */
-const bgU={amb:U.amb,as:{value:1},tB:{value:null},t:{value:0}},bg=new T.Mesh(new T.PlaneGeometry(2,2),new T.ShaderMaterial({uniforms:bgU,depthTest:false,depthWrite:false,vertexShader:`varying vec2 u;void main(){u=position.xy;gl_Position=vec4(position.xy,1.,1.);}`,fragmentShader:`uniform float as;uniform vec3 amb;uniform sampler2D tB;varying vec2 u;
-void main(){vec2 p=u;if(as>.75)p.y*=.75/as;else p.x*=as/.75;p.y=p.y*.9+.10;vec3 c=texture2D(tB,vec2(p.x*.5+.5,.5-p.y*.5)).rgb;c*=1.06*pow(amb,vec3(.55));
+const bgU={tc:{value:new T.Vector3()},tk:{value:matchMedia('(pointer:coarse)').matches?1:0},ph:{value:1},amb:U.amb,as:{value:1},tB:{value:null},t:{value:0}},bg=new T.Mesh(new T.PlaneGeometry(2,2),new T.ShaderMaterial({uniforms:bgU,depthTest:false,depthWrite:false,vertexShader:`varying vec2 u;void main(){u=position.xy;gl_Position=vec4(position.xy,1.,1.);}`,fragmentShader:`uniform float as,tk,ph;uniform vec3 amb,tc;uniform sampler2D tB;varying vec2 u;
+void main(){vec2 p=u;if(as>.75)p.y*=.75/as;else p.x*=as/.75;p.y=p.y*.9+.10;vec3 c=texture2D(tB,vec2(p.x*.5+.5,.5-p.y*.5)).rgb;c*=1.06*pow(amb,vec3(.55));c=mix(c,tc,tk*(1.-smoothstep(8.,170.,(1.-u.y)*.5*ph)));
  c+=(fract(sin(dot(gl_FragCoord.xy,vec2(12.9898,78.233)))*43758.5)-.5)/120.;gl_FragColor=vec4(c,1.);}`}));
 bg.renderOrder=-2;bg.frustumCulled=false;scene.add(bg);
 const gU={amb:U.amb,sh:{value:new T.Vector4(0,0,0,0)}},ground=new T.Mesh(new T.PlaneGeometry(110,80,1,1),new T.ShaderMaterial({transparent:true,uniforms:gU,vertexShader:`varying vec3 P;void main(){P=(modelMatrix*vec4(position,1.)).xyz;gl_Position=projectionMatrix*viewMatrix*vec4(P,1.);}`,fragmentShader:`uniform vec4 sh;uniform vec3 amb;varying vec3 P;float h(vec2 p){return fract(sin(dot(p,vec2(41.3,289.1)))*43758.5);}
@@ -218,8 +218,8 @@ function lay(){const w=innerWidth,h=innerHeight;wide=w>=820||w>h*1.25;dpr=Math.m
  home={x:wide?-.08:-.05,z:0};rear=wide?{x:.1,z:-4.4}:{x:.0,z:-5.6};
  cam.clearViewOffset();cam.position.set(0,cy+.12,d+.35);cam.lookAt(0,cy,0);cam.updateProjectionMatrix();cam.updateMatrixWorld();
  const p=V3(rear.x,2.08,rear.z).project(cam);lay.oy=(1-p.y)/2*h-h*(wide?.24:h<700?.055:.085);
- U.far.value.set(d+2,d+17);bgU.as.value=w/h;snU.px.value=R.domElement.height/(2*vf);shift()}
-function shift(){const w=innerWidth,h=innerHeight;cam.setViewOffset(w,h,wide?-w*.17:0,(lay.oy||0)*ez(W.back),w,h)}
+ U.far.value.set(d+2,d+17);bgU.as.value=w/h;bgU.ph.value=h;snU.px.value=R.domElement.height/(2*vf);shift()}
+let bk='';function bars(){const a=U.amb.value,k=[a.x,a.y/.995,a.z/1.015].map(v=>Math.pow(v,1/2.2)),m=c=>'rgb('+c.map((v,i)=>Math.min(255,Math.round(v*k[i])))+')',T1=[79,80,97],t=m(T1),z=m([183,187,200]);bgU.tc.value.set(...T1.map((v,i)=>Math.round(v*k[i])/255)); if(bk!==t+z){bk=t+z;const s=document.documentElement.style;s.setProperty('--tp',t);s.setProperty('--bz',z);document.querySelector('meta[name=theme-color]').content=t}}function shift(){const w=innerWidth,h=innerHeight;cam.setViewOffset(w,h,wide?-w*.17:0,(lay.oy||0)*ez(W.back),w,h)}
 const scr=(x,y,z,o=cat)=>{const p=o.localToWorld(V3(x,y,z)).project(cam);return[(p.x+1)/2*innerWidth,(1-p.y)/2*innerHeight]};
 
 /* --- скелет: сидит, встаёт, идёт --- */
@@ -355,7 +355,7 @@ function frame(ms){const dt=Math.min(.05,(ms-pt)/1e3||.016);pt=ms;now+=dt;const 
  if(calm.matches){yaw=pit=rol=0;lift=act==='pet'&&n?1:0}else{const k=1-Math.exp(-dt*5);yaw=lerp(yaw,ty,k);pit=lerp(pit,tp+(act==='hello'?.13*Math.sin(Math.PI*cl((now-at0-.1)/1.3,0,1)):0),k);rol=lerp(rol,act==='hello'?.09*wave:tr,k);
   const s=act==='leave'?70:38;lv+=((up-lift)*s-lv*(act==='leave'?14:8.2))*dt;lift+=lv*dt;if(!up&&lift<0){lift=0;lv=0}fv+=(-five*160-fv*13)*dt;five+=fv*dt}
  blinkT-=dt;if(blinkT<0){blink=1;if(blinkT<-.13){blinkT=1.6+Math.random()*3.6}}else blink=lerp(blink,0,1-Math.exp(-dt*22));if(calm.matches)blink=0;
- tickUI(dt);const td=shown?tod:.5;U.amb.value.set(lerp(1.22,.72,td),lerp(1.16,.77,td),lerp(1.05,.92,td)).multiplyScalar(1/ .97);
+ tickUI(dt);const td=shown?tod:.5;U.amb.value.set(lerp(1.22,.72,td),lerp(1.16,.77,td),lerp(1.05,.92,td)).multiplyScalar(1/ .97);bars();
  pose(t);bgU.t.value=t;snU.t.value=calm.matches?0:t;
  if(act==='pet'||act==='hello'){const[lx,ly]=scr(wide?.62:.20,wide?1.86:2.26,0,cat),pw=$('pet').offsetWidth;$('pet').style.transform=`translate(${cl(lx,8,innerWidth-pw-8)}px,${cl(ly-24,10,innerHeight)}px)`}
  if(gn)gn.gain.setTargetAtTime(on&&!document.hidden?(act==='back'?.10:.13)+.11*joy:0,ac.currentTime,.6);
