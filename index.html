@@ -67,7 +67,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 #arc{width:min(100%,420px);height:108px;margin:8px 0 20px}#adr{font-size:23px;margin-top:14px!important}#las{font-size:20px}#go{margin-top:28px;width:min(100%,420px);min-height:60px;font-size:21px}#ui #nt{font-size:17px}}
 @media(min-aspect-ratio:5/4) and (max-height:520px){#ui{padding-left:max(4vw,70px)}#q{font-size:16px}#day{font-size:21px;margin-top:0!important}#clk{font-size:46px;margin-top:0}#arc{height:62px;width:300px;margin:0 0 12px}#adr{font-size:15px;margin-top:0!important}#las{font-size:14px}#go{min-height:44px;margin-top:8px;font-size:17px;width:300px}#ui #nt{font-size:13px;min-height:22px;padding-top:4px}#hi{font-size:40px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+.up{padding-bottom:.24em!important;margin-bottom:-.16em!important}#ui #las{margin-bottom:12px!important}@media(max-height:780px) and (max-aspect-ratio:5/4){#clk{font-size:60px!important}#arc{height:76px!important;margin:0 0 12px!important}#day{font-size:24px!important}#adr{font-size:17px!important}#las{font-size:16px!important}#go{min-height:50px!important}}@media(max-height:610px) and (max-aspect-ratio:5/4){#clk{font-size:44px!important}#arc{height:58px!important}#day{font-size:20px!important}#adr{font-size:15px!important}#las{font-size:14px!important;margin-bottom:6px!important}#go{min-height:44px!important}}</style>
 </head>
 <body>
 <canvas id="c" role="img" aria-label="Пушистый котёнок снежного барса сидит в снегу и мурлычет"></canvas>
@@ -215,7 +215,7 @@ const ez=u=>{u=cl(u,0,1);return u*u*u*(u*(u*6-15)+10)};
 let wide=false,home={x:0,z:0},rear={x:0,z:-5},camD=8;
 function lay(){const w=innerWidth,h=innerHeight;wide=w>=820||w>h*1.25;dpr=Math.min(dpr,devicePixelRatio||1);R.setPixelRatio(dpr);R.setSize(w,h,false);cam.aspect=w/h;
  const vf=Math.tan(cam.fov*Math.PI/360),needH=wide?2.62:3.56,needW=wide?0:1.84,d=Math.max(needH/2/vf,needW/2/vf/cam.aspect),H=2*d*vf,cy=wide?1.08:2.42-H/2+(H-needH)*.35;camD=d;
- home={x:wide?-.08:-.17,z:0};rear=wide?{x:.1,z:-4.4}:{x:-.22,z:-5.6};
+ home={x:wide?-.08:-.05,z:0};rear=wide?{x:.1,z:-4.4}:{x:.0,z:-5.6};
  cam.clearViewOffset();cam.position.set(0,cy+.12,d+.35);cam.lookAt(0,cy,0);cam.updateProjectionMatrix();cam.updateMatrixWorld();
  const p=V3(rear.x,2.08,rear.z).project(cam);lay.oy=(1-p.y)/2*h-h*(wide?.24:h<700?.055:.085);
  U.far.value.set(d+2,d+17);bgU.as.value=w/h;snU.px.value=R.domElement.height/(2*vf);shift()}
