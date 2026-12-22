@@ -342,7 +342,7 @@ $('pet').onclick=()=>{sound();touched=true;sweep(true)};
 
 /* --- кадр --- */
 let pt=0,slow=0,fr=0,sl=0;
-function frame(ms){const dt=Math.min(.05,(ms-pt)/1e3||.016);pt=ms;now+=dt;const t=now;
+function frame(ms){const dt=Math.min(.08,(ms-pt)/1e3*1.6);pt=ms;now+=dt;const t=now;
  direct(dt);
  if(act==='pet'&&!touched&&!auto&&now-at0>.6&&!calm.matches)auto={t:0,c:false};
  let showHand=false;
@@ -369,7 +369,7 @@ function boot(d){lay();pose(0);
  if(d?.a==='back'){toBack();pend=false;mk=1;setTime(d.v??tv)}
  else if(d?.a==='pet'||calm.matches){W.x=home.x;W.z=home.z;greet();setAct('pet')}
  else setAct('in');
- direct(.001);frame(16);$('ld').style.opacity=0;setTimeout(()=>$('ld').hidden=true,1600);if(!window.TEST)requestAnimationFrame(frame)}
+ direct(.001);frame(16);$('ld').style.opacity=0;setTimeout(()=>$('ld').hidden=true,1600)}
 const calmLeave=()=>{if(calm.matches&&act==='leave')toBack()};setInterval(calmLeave,300);
 window.DBG={W,frame,st:()=>({act,n,lift,now,u:now-at0,shown}),run:(s,f=30)=>{for(let i=0;i<s*f;i++){const T_=R.render;if(i<s*f-1)R.render=()=>{};frame(pt+1000/f);R.render=T_}},pet:()=>{touched=true;stroke()},setAct};
 PH0.then(([p,b])=>{U.tP.value=p;bgU.tB.value=b;hot?.ready?hot.ready(boot):boot(hot?.data);window.UP=1});
